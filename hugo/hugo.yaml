@@ -1,0 +1,25 @@
+baseURL: https://example.org/
+languageCode: de-DE
+params:
+  contact:
+    email: @(Autor.mail)
+    phone: @(Autor.tel)
+  logo:
+     direction: column
+     src: /images/@(Projekt.logo)
+title: @(Projekt.title)
+subtitle: @(Projekt.subtitle)
+contentTypes:
+  text/markdown: {}
+  text/pandoc: {}
+markup:
+  defaultMarkdownHandler = "pandoc"
+
+security:
+  exec:
+    allow:
+        - '^pandoc$'
+        - '^go$'
+module:
+  imports:
+  - path: github.com/McShelby/hugo-theme-relearn

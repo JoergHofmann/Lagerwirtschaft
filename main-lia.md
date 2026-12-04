@@ -2,42 +2,53 @@
 author: @(Autor.name)
 email: @(Autor.mail)
 language: @(Projekt.shortlang)
-version: @(GetShortGITHash "")
+title: @(Projekt.title)
+subtitle: @(Projekt.subtitle)
+www_cover: @(Projekt.wwwCover)
 date: @(Monat[heute.month].MMMM) @(heute.year)
-
-icon: images/favicon.png
-titel: @(Projekt.title)
-logo: images/ich-zeichnung.png
+version: @(GetShortGITHash "")
+icon: @(Projekt.icon)
+date: @(Monat[heute.month].MMMM) @(heute.year)
+link: css/jho-lia.css
+logo: @(Projekt.logo)
 -->
 
+@include "lia-titelseite.md"
 
-<!-- style="color: blue; font-size: 35px; text-align: center" -->
-# @titel
+# Grundwissen
 
-<!-- style="color: blue; font-size: 25px; text-align: center:" -->
-@(Projekt.subtitle)
-
-@(br)
-@author@(br)
-@email
-
-@(br)
-@date@(br)
-Git: @version
+## Fachrechnen
 
 
-<!--# Einleitung
 
-@include "einfuehrung.md"
+
+## Bürgerliches Recht
+
+
+
+
+
+## Grundlagen des Wirtschaftens
+
+@include "wirtschaften.md"
+
+
 
 # Lernfeld 1: Güter annehmen und kontrollieren
+
+
+
 
 
 # Lernfeld 2: Güter lagern
 
 
 
+
+ 
 # Lernfeld 3: Güter bearbeiten
+
+
 
 
 
@@ -45,7 +56,11 @@ Git: @version
 
 
 
+
+
 # Lernfeld 5: Güter kommissionieren
+
+
 
 
 
@@ -53,7 +68,11 @@ Git: @version
 
 
 
-# Lernfeld 7: Touren planen
+
+
+# Lernfeld 7: Touren planen 
+
+
 
 
 
@@ -61,7 +80,11 @@ Git: @version
 
 
 
+
+
 # Lernfeld 9: Güter versenden
+
+
 
 
 
@@ -69,12 +92,26 @@ Git: @version
 
 
 
+
 # Lernfeld 11: Güter beschaffen
 
 
-# Ceterum censeo
 
-@include "ceterum_censeo.md" -->
 
-# Übungen 
-@include "uebungen.md" -->
+
+# Lernfeld 12: Kennzahlen ermitteln und auswerten
+# Formelsammlung
+
+@include "//home/jho64/Dokumente/Unterricht/Allgemein/Formelsammlung/formelsammlung.md"
+
+# Glossar
+@include "//home/jho64/Dokumente/Unterricht/Allgemein/Glossar/glossar.md"
+
+# Hilfreiche Links
+@include "//home/jho64/Dokumente/Unterricht/Allgemein/HilfreicheLinks/wiwi-links.md"
+
+
+# Mein ceterum censeo
+
+@include "//home/jho64/Dokumente/AllAboutMe/AboutMeText/ceterum-censeo.md"
+

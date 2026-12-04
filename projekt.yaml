@@ -1,10 +1,12 @@
----
-contextlang: "de-de"
 lang: "de-DE"
+contextlang: "de-de"
 shortlang: "de"
 title: "Logistik und Lagerwirtschaft"
-subtitle: "Eine ausführliche Einführung"
+subtitle: "Grundlagen für die kaufmännische Ausbildung"
 pagetitle: "Lagerwirtschaft"
 shorttitle: "Lagerwirtschaft"
-pdfCover: "lager-s.svg"
-wwwCover: "lager.svg"
+pdfCover:  lager-s.svg
+wwwCover: lager-s.svg
+logo: images/strichmaenchen.png 
+icon: images/strichmaenchen.svg
+Rechtstand: 2026
