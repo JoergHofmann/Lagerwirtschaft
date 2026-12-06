@@ -6,7 +6,7 @@ title: Logistik und Lagerwirtschaft
 subtitle: Grundlagen für die kaufmännische Ausbildung
 www_cover: lager-s.svg
 date: Dezember 2026
-version: 7302c77
+version: 158678d
 
 icon: images/strichmaenchen.svg
 date: Dezember 2026
