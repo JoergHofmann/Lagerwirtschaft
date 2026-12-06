@@ -1,7 +1,7 @@
 <section>
 ### Worum geht es? 
 
-Wäre ich Autor für eine bekannte Sachbuchreihe, wäre der Titel natürlich "Lagerhaltung für Dummies", doch leider konnte ich den ![Wiley-VCH-Verlag](https://www.wiley-vch.de/de/) noch nicht von diesem Projekt überzeugen. Trotzdem werde ich versuchen, das Thema möglichst verständlich zu vermitteln.    
+Wäre ich Autor für eine bekannte Sachbuchreihe, wäre der Titel natürlich "Lagerhaltung für Dummies", doch leider konnte ich den [Wiley-VCH-Verlag](https://www.wiley-vch.de/de/) noch nicht von diesem Projekt überzeugen. Trotzdem werde ich versuchen, das Thema möglichst verständlich zu vermitteln.    
 
 
 
