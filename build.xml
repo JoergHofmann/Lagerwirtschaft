@@ -50,19 +50,6 @@
 		</copy>
 	</target>
 
-	<target name="copy4hugo" depends="prepare" unless="done">
-		<mkdir dir="0_${ant.project.name}.hugo/assets/images" />
-		<copy todir="0_${ant.project.name}.hugo/assets/images" overwrite="true">
-			<fileset dir="images" includes="*.png" />
-			<fileset dir="images" includes="*.svg" />
-			<fileset dir="images" includes="*.gif" />
-			<fileset dir="images" includes="*.jpg" />
-			<fileset dir="images" includes="*.pdf" />
-		</copy>
-        <copy file="0_${ant.project.name}.hugo/assets/images/ich-zeichnung.png" tofile="0_${ant.project.name}.hugo/assets/images/favicon.png" />
-	    <property name="done" value="done" />
-	</target>
-
 	<target name="copy4pdf" depends="prepare" unless="done">
 		<copy todir="0_TMP" overwrite="true">
 			<fileset dir="images" includes="*.png" />
@@ -99,58 +86,6 @@
 		<arg line="-T ${ant.project.name}.md -u ${ftpUser}:${ftpPw} ${ftpServer}/${ftpPfad}/${ant.project.name}.md" />
 	    </exec>
 	    <property name="done" value="done" />
-	</target>
-
-	<target name="html" depends="prepare" unless="done">
-        <echo message="HTML"/>
-	    <antcall target="copy4pdf" />
-	    <echo message="HTML:ypp"/>
-        <exec executable="ypp" output="0_TMP/${ant.project.name}.md" logError="true">
-		    <arg line="-l html.lua main-html.md" />
-	    </exec>
-        <echo message="HTML:pandoc"/>
-		<exec executable="pandoc" dir="0_TMP">
-			<arg line="${ant.project.name}.md --template=jho --toc -s -o ${ant.project.name}.html" />
-		</exec>
-	    <property name="done" value="done" />
-	</target>
-
-	<target name="hugo" depends="prepare" unless="done">
-	    <antcall target="copy4hugo" />
-	    <exec executable="ypp" output="0_${ant.project.name}.hugo/hugo.yaml" logError="true">
-		<arg line="-l hugo.lua hugo/hugo.yaml" />
-	    </exec>
-	    <exec executable="ypp" output="0_${ant.project.name}.hugo/content/_index.pdc" logError="true">
-		<arg line="-l hugo.lua main-hugo.md" />
-	    </exec>
-	    <!-- <apply executable="ypp" dir="0_TMP" dest="0_TMP" logError="true">
-		<arg line="-l hugo.lua" />
-		<srcfile />
-		<arg line="-o " />
-		<targetfile />
-		<fileset dir="0_TMP">
-			<include name="${prefix}-kap*.md" />
-			<exclude name="${prefix}-kap-h.md" />
-		</fileset>
-		<mapper type="glob" from="*.md" to="*.pdc" />
-	    </apply> -->
-	    <property name="done" value="done" />
-	</target>
-
-
-
-	<target name="pt-pdf" depends="copy4pdf" unless="done">
-		<exec executable="ypp" dir = "0_TMP" output="0_TMP/pt-${ant.project.name}.md" logError="true">
-			<arg line="-l context.lua pruefungstraining-pdf.md" />
-		</exec>
-		<exec executable="pandoc" dir="0_TMP">
-			<arg line="pt-${ant.project.name}.md -t context+ntb+raw_tex --toc=true  --template=jho -s -o pt-${ant.project.name}.tex" />
-		</exec>
-		<exec executable="context" dir="0_TMP">
-			<arg line="pt-${ant.project.name}.tex --result=pt-${ant.project.name}.pdf" />
-		</exec>
-		<move file="0_TMP/pt-${ant.project.name}.pdf" tofile="0_OUT/pt-${ant.project.name}.pdf" />
-		<property name="done" value="done" />
 	</target>
 
 	<target name="pdf" depends="copy4pdf" unless="done">
