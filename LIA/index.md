@@ -6,7 +6,7 @@ title: Logistik und Lagerwirtschaft
 subtitle: Grundlagen für die kaufmännische Ausbildung
 www_cover: lager-s.svg
 date: Dezember 2026
-version: 0f22125
+version: 7302c77
 
 icon: images/strichmaenchen.svg
 date: Dezember 2026
@@ -50,7 +50,7 @@ Mein Name ist Jörg Hofmann und ich bin seit 2003 Dozent für betriebswirtschaft
 
 Zum Schluß noch ein Hinweis in eigener Sache:
 
-In diesem Dokument finden sie viele Links zu externen Quellen. Nun ist das Internet eine äußerst schnellebige Angelegenheit und es kann sein, das ein Link nicht mehr funktioniert. In diesem Fall bitte ich um eine kurze Mail an mich: [joerg.hofmann@jho-home.de](joerg.hofmann@jho-home.de)
+In diesem Dokument finden sie viele Links zu externen Quellen. Nun ist das Internet eine äußerst schnellebige Angelegenheit und es kann sein, das ein Link nicht mehr funktioniert. In diesem Fall bitte ich um eine kurze Mail an mich: [joerg.hofmann@jho-home.de](mailto:joerg.hofmann@jho-home.de)
 </section>
 
 
