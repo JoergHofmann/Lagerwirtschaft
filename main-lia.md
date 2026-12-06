@@ -15,6 +15,14 @@ logo: @(Projekt.logo)
 
 @include "lia-titelseite.md"
 
+# Einleitung
+
+## Aufbau des Kurses
+
+@include "aufbau.md"
+
+
+ 
 # Grundwissen
 
 ## Fachrechnen
