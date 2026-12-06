@@ -6,7 +6,7 @@ title: Logistik und Lagerwirtschaft
 subtitle: Grundlagen für die kaufmännische Ausbildung
 www_cover: lager-s.svg
 date: Dezember 2026
-version: 0361254
+version: 7e05634
 
 icon: images/strichmaenchen.svg
 date: Dezember 2026
@@ -34,7 +34,7 @@ Rechtsstand: 2026
 <section>
 ### Worum geht es? 
 
-Wäre ich Autor für eine bekannte Sachbuchreihe, wäre der Titel natürlich "Lagerhaltung für Dummies", doch leider konnte ich den ![Wiley-VCH-Verlag](https://www.wiley-vch.de/de/) noch nicht von diesem Projekt überzeugen. Trotzdem werde ich versuchen, das Thema möglichst verständlich zu vermitteln.    
+Wäre ich Autor für eine bekannte Sachbuchreihe, wäre der Titel natürlich "Lagerhaltung für Dummies", doch leider konnte ich den [Wiley-VCH-Verlag](https://www.wiley-vch.de/de/) noch nicht von diesem Projekt überzeugen. Trotzdem werde ich versuchen, das Thema möglichst verständlich zu vermitteln.    
 
 
 
