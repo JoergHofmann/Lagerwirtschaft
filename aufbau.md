@@ -17,5 +17,5 @@ Mein Name ist Jörg Hofmann und ich bin seit 2003 Dozent für betriebswirtschaft
 
 Zum Schluß noch ein Hinweis in eigener Sache:
 
-In diesem Dokument finden sie viele Links zu externen Quellen. Nun ist das Internet eine äußerst schnellebige Angelegenheit und es kann sein, das ein Link nicht mehr funktioniert. In diesem Fall bitte ich um eine kurze Mail an mich: <@(Autor.mail)>
+In diesem Dokument finden sie viele Links zu externen Quellen. Nun ist das Internet eine äußerst schnellebige Angelegenheit und es kann sein, das ein Link nicht mehr funktioniert. In diesem Fall bitte ich um eine kurze Mail an mich: [@(Autor.mail)](@(Autor.mail))
 </section>
